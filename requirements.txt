@@ -1,0 +1,7 @@
+impacket
+pycryptodome
+tqdm
+tabulate
+fpdf2
+matplotlib
+
